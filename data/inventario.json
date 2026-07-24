@@ -1,0 +1,82 @@
+[
+    {
+        "ip": "192.168.1.254",
+        "hostname": "desconocido",
+        "mac": "AC:60:6F:08:B8:70",
+        "tipo": "desconocido",
+        "sistema": "desconocido",
+        "estado": "activo"
+    },
+    {
+        "ip": "192.168.1.64",
+        "hostname": "XboxOne",
+        "mac": "pendiente",
+        "tipo": "desconocido",
+        "sistema": "desconocido",
+        "estado": "inactivo"
+    },
+    {
+        "ip": "192.168.1.65",
+        "hostname": "desconocido",
+        "mac": "DE:70:FD:29:C0:7B",
+        "tipo": "desconocido",
+        "sistema": "desconocido",
+        "estado": "activo"
+    },
+    {
+        "ip": "192.168.1.66",
+        "hostname": "desconocido",
+        "mac": "CA:09:0B:61:45:8E",
+        "tipo": "desconocido",
+        "sistema": "desconocido",
+        "estado": "activo"
+    },
+    {
+        "ip": "192.168.1.69",
+        "hostname": "desconocido",
+        "mac": "pendiente",
+        "tipo": "desconocido",
+        "sistema": "desconocido",
+        "estado": "inactivo"
+    },
+    {
+        "ip": "192.168.1.71",
+        "hostname": "desconocido",
+        "mac": "02:6E:56:25:66:92",
+        "tipo": "desconocido",
+        "sistema": "desconocido",
+        "estado": "inactivo"
+    },
+    {
+        "ip": "192.168.1.72",
+        "hostname": "desconocido",
+        "mac": "pendiente",
+        "tipo": "desconocido",
+        "sistema": "desconocido",
+        "estado": "inactivo"
+    },
+    {
+        "ip": "192.168.1.74",
+        "hostname": "DYBALA",
+        "mac": "desconocida",
+        "tipo": "desconocido",
+        "sistema": "desconocido",
+        "estado": "activo"
+    },
+    {
+        "ip": "192.168.1.84",
+        "hostname": "desconocido",
+        "mac": "62:68:29:97:2F:7C",
+        "tipo": "desconocido",
+        "sistema": "desconocido",
+        "estado": "inactivo"
+    },
+    {
+        "ip": "192.168.1.87",
+        "hostname": "desconocido",
+        "mac": "8E:4F:90:3A:A9:0B",
+        "tipo": "desconocido",
+        "sistema": "desconocido",
+        "estado": "inactivo"
+    }
+]

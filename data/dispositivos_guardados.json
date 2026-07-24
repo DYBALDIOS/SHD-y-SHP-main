@@ -1,0 +1,74 @@
+[
+  {
+    "ip": "192.168.1.254",
+    "hostname": "desconocido",
+    "mac": "pendiente",
+    "tipo": "desconocido",
+    "sistema": "desconocido",
+    "estado": "activo"
+  },
+  {
+    "ip": "192.168.1.64",
+    "hostname": "XboxOne",
+    "mac": "pendiente",
+    "tipo": "desconocido",
+    "sistema": "desconocido",
+    "estado": "inactivo"
+  },
+  {
+    "ip": "192.168.1.65",
+    "hostname": "desconocido",
+    "mac": "pendiente",
+    "tipo": "desconocido",
+    "sistema": "desconocido",
+    "estado": "inactivo"
+  },
+  {
+    "ip": "192.168.1.66",
+    "hostname": "desconocido",
+    "mac": "pendiente",
+    "tipo": "desconocido",
+    "sistema": "desconocido",
+    "estado": "activo"
+  },
+  {
+    "ip": "192.168.1.71",
+    "hostname": "desconocido",
+    "mac": "pendiente",
+    "tipo": "desconocido",
+    "sistema": "desconocido",
+    "estado": "activo"
+  },
+  {
+    "ip": "192.168.1.72",
+    "hostname": "desconocido",
+    "mac": "pendiente",
+    "tipo": "desconocido",
+    "sistema": "desconocido",
+    "estado": "inactivo"
+  },
+  {
+    "ip": "192.168.1.74",
+    "hostname": "DYBALA",
+    "mac": "pendiente",
+    "tipo": "desconocido",
+    "sistema": "desconocido",
+    "estado": "activo"
+  },
+  {
+    "ip": "192.168.1.84",
+    "hostname": "desconocido",
+    "mac": "pendiente",
+    "tipo": "desconocido",
+    "sistema": "desconocido",
+    "estado": "inactivo"
+  },
+  {
+    "ip": "192.168.1.87",
+    "hostname": "desconocido",
+    "mac": "pendiente",
+    "tipo": "desconocido",
+    "sistema": "desconocido",
+    "estado": "activo"
+  }
+]
